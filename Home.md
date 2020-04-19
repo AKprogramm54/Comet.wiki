@@ -1,8 +1,8 @@
-Welcome to the Comet wiki!
+# Welcome to the Comet wiki!
 
-Commands: 
+## Commands: 
 
-co!ping = Latence
-co!help = send a mp with the wiki's link
-co!invite = send a mp with the bot's invite link
-co!send [message] = send a message who contents [message], and delete the latest message
+`co!ping` = to show bot's latency <br>
+`co!help` = to send a dm with the wiki's link <br>
+`co!invite` = to send a dm with the bot's invite link <br>
+`co!send [message]` = to send a message who includes [message], and delete the last message
